@@ -1,0 +1,25 @@
+# 火/烟/跌倒检测模型 RKNN 部署&调用说明
+## 一、环境说明
+- 适配系统：Linux（Ubuntu 20.04/22.04 或 原厂Buildroot）
+- 适配Python版本：Python 3.7.x
+- 适配硬件：瑞芯微RK3399pro开发板
+- 模型格式：RKNN（瑞芯微专用量化格式，开发板端加速推理）
+
+---
+
+## 二、环境准备（开发板上执行，仅首次安装）
+### 1. 确认Python版本
+打开终端，输入以下命令：
+```bash
+python3 --version
+升级pip
+python3 -m pip install --upgrade pip
+按照顺序安装依赖包
+# 1. 安装 OpenCV 和 NumPy（指定兼容Python 3.7的版本）
+python3 -m pip install opencv-python==4.5.5.64 numpy==1.19.5
+
+# 2. 安装 RKNN Toolkit2 Lite（开发板专用，必须装lite版）
+# 注意：如果直接 pip install 失败，去瑞芯微官网下载对应 Python 3.7 的 .whl 包安装
+python3 -m pip install rknn-toolkit2-lite
+验证安装
+python3 -c "import rknnlite; import cv2; import numpy; print('✅ 所有依赖安装成功！')"

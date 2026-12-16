@@ -1,0 +1,22 @@
+# 计算机视觉
+opencv-python==4.5.3           # 图像处理和视频采集
+numpy==1.21.6                  # 数值计算
+
+# 触摸输入
+evdev                          # Linux 输入设备处理（无版本属性，直接安装）
+
+# Jupyter/交互环境
+ipywidgets==7.6.3              # Jupyter 交互组件
+ipython==7.23.1                # 交互 Python 环境
+
+# RKNN 模型推理
+rknn-toolkit==1.7.5            # RKNN 工具包（Rockchip 官方，需适配 RK3399Pro）
+
+# 以下为 Python 标准库，无需安装，仅作为说明
+# threading
+# time
+# sys
+# os
+# ctypes
+# typing
+# queue

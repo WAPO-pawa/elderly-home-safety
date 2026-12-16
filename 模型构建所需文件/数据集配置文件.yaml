@@ -1,0 +1,9 @@
+path: ./datasets/fire-smoke-fall #实际数据集位置
+train: images/train
+val: images/train    # 直接用训练集当验证集
+
+nc: 3
+names:
+  0: fire
+  1: smoke
+  2: fall

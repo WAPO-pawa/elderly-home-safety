@@ -1,0 +1,25 @@
+训练平台
+Windows 10 本地训练
+硬件配置
+CPU：Intel 系列
+内存：8GB 以上
+无独立显卡（CPU 训练）
+硬盘：SSD
+操作系统
+Windows 10 64 位
+深度学习框架
+Python 3.10+
+PyTorch 2.0+
+Ultralytics YOLOv8
+环境依赖包
+pip install torch torchvision
+pip install ultralytics
+pip install opencv-python
+pip install pillow
+数据集导入
+datasets/
+   fire-smoke-fall/
+      images/
+         train/
+      labels/
+         train/
